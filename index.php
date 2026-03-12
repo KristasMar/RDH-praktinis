@@ -17,8 +17,18 @@ if ($conn->connect_error) {
 }
 
 // SQL užklausa duomenims gauti
+// HEAD
+$sqlHead = "SELECT * FROM head";
+$resultHead = $conn->query($sqlHead);
+
+// Patikriname, ar užklausa sėkminga
+if (!$resultHead) {
+    die("Head SQL klaida: " . $conn->error);
+}
+$head = $resultHead->fetch_assoc();
+
 // HEADER
-$sqlHeader = "SELECT * FROM header LIMIT 1";
+$sqlHeader = "SELECT * FROM header";
 $resultHeader = $conn->query($sqlHeader);
 
 // Patikriname, ar užklausa sėkminga
@@ -29,7 +39,7 @@ if (!$resultHeader) {
 $header = $resultHeader->fetch_assoc();
 
 // PAGRINDINIS
-$sqlPagrindinis = "SELECT * FROM pagrindinis LIMIT 1";
+$sqlPagrindinis = "SELECT * FROM pagrindinis";
 $resultPagrindinis = $conn->query($sqlPagrindinis);
 
 // Patikriname, ar užklausa sėkminga
@@ -39,7 +49,7 @@ if (!$resultPagrindinis) {
 $pagrindinis = $resultPagrindinis->fetch_assoc();
 
 // FOOTER
-$sqlFooter = "SELECT * FROM footer LIMIT 1";
+$sqlFooter = "SELECT * FROM footer";
 $resultFooter = $conn->query($sqlFooter);
 
 // Patikriname, ar užklausa sėkminga
@@ -59,8 +69,10 @@ if ($template === false) {
     die("Nepavyko nuskaityti HTML šablono");
 }
 // Pakeičiame šablono vietas su duomenimis iš duomenų bazės
+// HEAD duomenys
+$template = str_replace("{{title_pagrindinis}}", $head['title_pagrindinis'], $template);
+
 // HEADER duomenys
-$template = str_replace("{{title}}", $header['title'], $template);
 $template = str_replace("{{RDH1}}", $header['RDH1'], $template);
 $template = str_replace("{{RDH2}}", $header['RDH2'], $template);
 $template = str_replace("{{RDH3}}", $header['RDH3'], $template);
