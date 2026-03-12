@@ -1,0 +1,84 @@
+<?php
+error_reporting(E_ALL);
+ini_set('display_errors', 1);
+
+// Prisijungimo prie duomenų bazės parametrai
+$servername = "localhost";
+$username = "root";
+$password = "";
+$dbname = "RDH"; 
+
+// Sukuriame prisijungimą prie duomenų bazės
+$conn = new mysqli($servername, $username, $password, $dbname);
+
+// Patikriname, ar prisijungimas sėkmingas
+if ($conn->connect_error) {
+    die("Prisijungti nepavyko: " . $conn->connect_error);
+}
+
+// SQL užklausa duomenims gauti
+// HEADER
+$sqlHeader = "SELECT * FROM header LIMIT 1";
+$resultHeader = $conn->query($sqlHeader);
+
+// Patikriname, ar užklausa sėkminga
+if (!$resultHeader) {
+    die("Header SQL klaida: " . $conn->error);
+}
+
+$header = $resultHeader->fetch_assoc();
+
+// PAGRINDINIS
+$sqlPagrindinis = "SELECT * FROM pagrindinis LIMIT 1";
+$resultPagrindinis = $conn->query($sqlPagrindinis);
+
+// Patikriname, ar užklausa sėkminga
+if (!$resultPagrindinis) {
+    die("Pagrindinis SQL klaida: " . $conn->error);
+}
+$pagrindinis = $resultPagrindinis->fetch_assoc();
+
+// FOOTER
+$sqlFooter = "SELECT * FROM footer LIMIT 1";
+$resultFooter = $conn->query($sqlFooter);
+
+// Patikriname, ar užklausa sėkminga
+if (!$resultFooter) {
+    die("Footer SQL klaida: " . $conn->error);
+}
+$footer = $resultFooter->fetch_assoc();
+
+// Uždaryti prisijungimą prie DB
+$conn->close();
+
+// Nuskaitome HTML šabloną kaip tekstą
+$template = file_get_contents('template.html');
+
+// Patikriname, ar šablonas buvo sėkmingai nuskaitytas
+if ($template === false) {
+    die("Nepavyko nuskaityti HTML šablono");
+}
+// Pakeičiame šablono vietas su duomenimis iš duomenų bazės
+// HEADER duomenys
+$template = str_replace("{{title}}", $header['title'], $template);
+$template = str_replace("{{RDH1}}", $header['RDH1'], $template);
+$template = str_replace("{{RDH2}}", $header['RDH2'], $template);
+$template = str_replace("{{RDH3}}", $header['RDH3'], $template);
+
+// PAGRINDINIS duomenys
+$template = str_replace("{{antraste_tekstas}}", $pagrindinis['antraste_tekstas'], $template);
+$template = str_replace("{{tech_pavadinimas1}}", $pagrindinis['tech_pavadinimas1'], $template);
+$template = str_replace("{{aprasymas1}}", $pagrindinis['aprasymas1'], $template);
+$template = str_replace("{{tech_pavadinimas2}}", $pagrindinis['tech_pavadinimas2'], $template);
+$template = str_replace("{{aprasymas2}}", $pagrindinis['aprasymas2'], $template);
+$template = str_replace("{{RDH_aprasymas}}", $pagrindinis['RDH_aprasymas'], $template);
+$template = str_replace("{{daugiau}}", $pagrindinis['daugiau'], $template);
+
+// FOOTER duomenys
+$template = str_replace("{{sukis}}", $footer['sukis'], $template);
+$template = str_replace("{{kontaktai}}", $footer['kontaktai'], $template);
+$template = str_replace("{{copy}}", $footer['copy'], $template);
+
+// Atvaizduojame HTML su įterptais duomenimis
+echo $template;
+?>

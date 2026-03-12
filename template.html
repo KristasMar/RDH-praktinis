@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="lt">
+<head>
+	<title>{{title}}</title>
+	<meta charset="utf-8">
+	<meta name="description" content="Recce Defense Hub pristato karinę techniką: tankus, šarvuočius, ginkluotę ir istoriją. Naujienos, analizės ir galerijos – viskas vienoje vietoje.">
+	<meta name="keywords" content="karinė technika, NATO, tankai, šarvuočiai, ginkluotė, Leopard 2, Lietuvos kariuomenė, karinė analizė, karinė istorija, Recce Defense Hub">
+	<meta name="robots" content="noindex, nofollow">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<link rel="stylesheet" type="text/css" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link href="https://fonts.googleapis.com/css2?family=Anton&display=swap" rel="stylesheet">
+	<link rel="icon" type="image/x-icon" href="favicon.ico">
+
+</head>
+<body>
+<header>
+	<div class="funkciju_langas">
+		<a href="https://www.facebook.com/" target="_blank">
+			<img src="./images/header/FB.png" alt="Facebook ">
+		</a>	
+	</div>
+	
+	<nav>
+		
+		<div class="logo">
+			<video class="logo_video"
+				autoplay
+				muted
+				loop
+				playsinline
+				preload="auto"
+				aria-label="RDH logo animation">
+				<source src="./images/3D.webm" type="video/webm">
+    		</video>
+			
+		</div>	
+			<h1 class="RDH">{{RDH1}}<br>{{RDH2}}<br>{{RDH3}}</h1>
+		<div class="navigacija">
+			<a href="./Tankai/index.html"><img src="./images/header/Tankas.png" alt="Tankas"></a>
+			<a href=""><img src="./images/header/IFV.png" alt="Pėstininkų kovos mašina"></a>
+			<a href=""><img src="./images/header/Artilerija.png" alt="Artilerija"></a>
+			<a href=""><img src="./images/header/Sraigtasparnis.png" alt="Sraigtasparnis"></a>
+			<a href="./Galerija/index.html"><img src="./images/header/Galerija.png" alt="Galerija"></a>
+			<a href="./apie_mus/index.html"><img src="./images/header/About.png" alt="Apie mus"></a>
+		</div>
+		<div class="TEL">
+			<input type="checkbox" id="nav-toggle" class="nav-toggle">
+
+			<!-- hamburger mygtukas -->
+			<label for="nav-toggle" class="burger" aria-label="Atidaryti meniu">
+				<span></span><span></span><span></span>
+			</label>
+
+			<!-- meniu, kuris išsiskleidžia į apačią -->
+			<ul class="hamburger">
+				<li><a href="./Tankai/index.html">Tankas</a></li>
+				<li><a href="">IFV</a></li>
+				<li><a href="">Artilerija</a></li>
+				<li><a href="">Sraigtasparnis</a></li>
+				<li><a href="./Galerija/index.html">Galerija</a></li>
+				<li><a href="./apie_mus/index.html">Apie mus</a></li>
+			</ul>
+		</div>
+	</nav>
+</header>
+
+<main>
+
+	<section class="antraste">
+		<h1 class="antraste_tekstas">{{antraste_tekstas}}</h1>
+	</section>
+
+	<div class="pgr_info">
+		<article class="pirmas">
+			<img src="./images/header/Leopard2A6.png" alt="Leopard 2A6 tankas">
+			<h2 class="tech_pavadinimas">{{tech_pavadinimas1}}</h2>
+			<p class="aprasymas">{{aprasymas1}}</p>
+			<a class="daugiau" href="./Tankai/LEOPARD2A6/index.html">{{daugiau}}</a>
+		</article>
+		<article class="antras">
+			<img src="./images/header/BTR-80A.png" alt="BTR - 80A">
+			<h2 class="tech_pavadinimas2">{{tech_pavadinimas2}}</h2>
+			<p class="aprasymas">{{aprasymas2}}</p>
+			<a class="daugiau" href="#">{{daugiau}}</a>
+		</article>
+		<article class="trecias">
+			<h3 class="RDH_aprasymas">{{RDH_aprasymas}}</h3>
+		</article>
+	</div>
+	
+</main>
+<footer>
+	<div class="footer">
+		<p class="sukis">{{sukis}}</p>
+		<p class="kontaktai">{{kontaktai}}</p>
+		<p class="copy">{{copy}}</p>
+	</div>
+</footer>
+</body>
+</html>
