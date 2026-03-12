@@ -1,0 +1,433 @@
+html, body, div, span, applet, object, iframe,
+h1, h2, h3, h4, h5, h6, p, blockquote, pre,
+a, abbr, acronym, address, big, cite, code,
+del, dfn, em, img, ins, kbd, q, s, samp,
+small, strike, strong, sub, sup, tt, var,
+b, u, i, center,
+dl, dt, dd, ol, ul, li,
+form, label,
+table, caption, tbody, tfoot, thead, tr, th, td,
+article, aside, canvas, details, embed,
+figure, figcaption, footer, header, hgroup,
+menu, nav, output, ruby, section, summary,
+time, mark, audio, video {
+    margin: 0;
+    padding: 0;
+    border: 0;
+    font-size: 100%;
+    font: inherit;
+    vertical-align: baseline;
+}
+:root {
+--header-background-color: #acbcac;
+--main-background-color: #626a62;
+--footer-background-color: #2b2d2b;
+}
+
+body {
+
+    font-family:  'Impact','Anton', sans-serif;
+}
+
+/*----------------------------------HEADER---------------------------------*/
+
+html, body { overflow-x: hidden; }
+
+header { 
+  background-color: var(--header-background-color);
+  height: 250px;
+}
+nav {
+    display: flex;
+    align-items: center;
+    max-width: 65%;      
+}
+
+.tankai_header{
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  align-items: center;
+  gap: 32%;
+  max-width: 100%;
+  margin: 0 auto;      /* centre puslapyje */
+  padding-top: 20px;
+}
+
+.logo img {
+    display: block;
+    width: auto;
+    height: 205px;
+    object-fit: contain;
+}
+
+.pavadinimas{
+  margin: 0;
+  text-align: center;
+  font-family: 'Impact', sans-serif;
+  font-weight: 900;
+  letter-spacing: 0.2em;
+  font-size: 100px;
+  color: #2b2d2b;
+}
+
+.tankai_logo img {
+   display: block;
+    width: auto;
+    height: 205px;
+    object-fit: contain;
+}
+
+.funkciju_langas {
+    width:50px;
+    height:35px; 
+    background-color: var(--footer-background-color);
+    position:absolute;
+    right: 0%;
+    top:0%; 
+    display:flex;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+    flex-direction:row;
+    align-items: center;
+    
+}
+.funkciju_langas img {
+    width:25px;
+    height:auto;
+}
+
+/*----------------------------------MAIN---------------------------------*/
+
+main{
+  background-color: var(--main-background-color);
+  background-image: url("../images/header/Galerija_fonas.png");
+  background-size: 550px auto;
+  background-position: center;
+  background-repeat: no-repeat;
+  
+  height: 1000px;
+  padding-top: 40px;
+}
+
+.antraste{
+  position: relative;
+  min-height: 46px;  
+}
+
+.antraste_tekstas{
+  position: relative; 
+  z-index: 1;    /* virš pritemdymo */
+  margin: 0;
+  text-align: center;
+  font-weight: 900;
+  font-size: 35px; 
+  color: #2b2d2b;                      
+}
+
+.pgr_info {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr 1fr; /* keturi lygūs stulpeliai */
+  gap: 6%;
+  max-width: 1500px;
+  margin: 24px auto;                  /* centruoja bloką */
+  padding: 16px;
+}
+.pgr_info_tel {
+  display: none;
+}
+.pgr_info_tel2 {
+  display: none;
+}
+.pgr_info img{
+  display: block;
+  width: 100%;
+  height: auto;
+  max-height: 200px;                  
+  object-fit: contain;
+  margin: 0 auto 8px;
+}
+
+/* užvedu pelę */
+.pgr_info img:hover{  
+  box-shadow: 0 6px 16px #2b2d2b;
+  transform: translateY(-1px);
+}
+
+.pirmas img{
+    height: 200px;
+    width: auto;  
+}
+
+.antras img{
+    height: 200px; 
+    width: auto;  
+}
+
+.tech_pavadinimass{ 
+  padding-top: 1%;
+  margin:30% 0 57%;
+  font-size:50px;
+  text-align:center;
+  color: #2b2d2b;
+  letter-spacing: 0.1em;
+ }
+ .tech_pavadinimas{ 
+  padding-top: 1%;
+  margin:30% 0 57%;
+  font-size:50px;
+  text-align:center;
+  color: #2b2d2b;
+  letter-spacing: 0.1em;
+ }
+
+ .tech_pavadinimass2{ 
+  margin:30% 0 58%;
+  font-size:50px;
+  text-align:center;
+  color: #2b2d2b;
+  letter-spacing: 0.1em;
+ }
+.tech_pavadinimas2{ 
+  margin:30% 0 58%;
+  font-size:50px;
+  text-align:center;
+  color: #2b2d2b;
+  letter-spacing: 0.1em;
+ }
+
+
+
+
+/*----------------------------------FOOTER---------------------------------*/
+
+footer{
+  background-color: var(--footer-background-color);
+  height: 100px;
+}
+
+.footer {
+  color:#fff;
+  text-align: center;
+  padding-top: 20px;
+  font-size: 14px;
+}
+
+/*----------------------------------PRINT---------------------------------*/
+@media print {
+
+  /* A4 + Word paraštės */
+  @page {
+    size: A4 portrait;
+    margin: 2.54cm; /* Word standartas */
+  }
+
+  /* Šriftas ir bazė */
+  html, body {
+    color: #000 !important;     /* juodas tekstas */
+    background: #fff !important;
+  }
+
+  /* Paslėpti nereikalingus elementus */
+  header, nav, .site-header, .navigacija,
+  .logo, .logo_video,
+   video, iframe, .hero-3, .nato_juosta,
+  .sidebar, .footer-links, .site-footer,
+  .no-print,  .forma {
+    display: none !important;
+  }
+
+  /* Turinys – maksimalus plotis, gražūs paraštės viduje */
+  main, .pgr_info, .antraste, section, article {
+    max-width: 100% !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    background: transparent !important;
+    box-shadow: none !important;
+  }
+  main{
+    height: 720px;
+  }
+  .antraste_tekstas, .antraste_kontaktai, .antraste_p, .antraste_sarasas, .footer, .pgr_info, .pirmas, .antras, .tech_pavadinimas, .tech_pavadinimas2, .tech_pavadinimass, .tech_pavadinimass2  {
+    font-size: medium;
+    margin: 25px 0 0 0; 
+    line-height: 1;
+    text-align:center;
+    font-family: 'Times New Roman', Times, serif;
+  }
+  .tech_pavadinimas2{
+    padding-top: 45px;
+  }
+  .tech_pavadinimas{
+    padding-top: 45px;
+  }
+  .tech_pavadinimass {
+    padding-top: 10px;
+  }
+  .tech_pavadinimass2 {
+    padding-top: 10px;
+  }
+  .pgr_info img{
+    height: 80px !important;
+    width: auto;  
+  }
+
+  .pgr_info img:hover{  
+  box-shadow: none;
+  transform: none;
+  }
+
+   /* Paveikslai – tilptų ir neskiltų per puslapį */
+  img {
+    max-width: 100% !important;
+    height: auto !important;
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+}
+  /*----------------------------------PLANČETINIS---------------------------------*/
+
+@media (min-width: 768px) and (max-width: 1024px) {
+
+  /*----------------HEADER-------------------*/
+
+  html, body { overflow-x: hidden; }
+  
+  header{
+    height: 200px;
+    padding-top: 20px;
+  }
+  
+
+  .pavadinimas{
+    font-size: 60px;
+    margin: 0;
+  text-align: center;      /* tekstas centre */
+  justify-self: center; 
+  }
+
+  .tankai_header {
+    gap: 13%;
+    grid-template-columns: auto 1fr auto;
+    align-items: center;
+    margin-left: 15%;
+  }
+
+  .tankai_header img {
+   display: block;
+    width: auto;
+    height: 150px;
+    object-fit: contain;
+  }
+
+  /*----------------MAIN-------------------*/
+
+  main{
+    height: auto;
+  }
+  .pgr_info_tel {
+     display: grid;
+      grid-template-columns: 1fr 1fr;
+  }
+  .tech_pavadinimas {
+    margin: 118px 0 60px;
+  }
+  .tech_pavadinimas1 {
+    margin:58px 0 58px;
+    font-size:50px;
+    text-align:center;
+    color: #2b2d2b;
+    letter-spacing: 0.1em;
+  }
+
+  .pgr_info_tel img{
+    padding-left: 5%;
+  }
+  .antraste_tekstas{
+    font-size: 35px;
+  }
+  .pgr_info {
+    display: none;
+  }
+  .pirmas img{
+    height: 180px;
+    width: 320px;  
+  }
+  /* užvedu pelę */
+  .pgr_info_tel img:hover{  
+    box-shadow: 0 6px 16px #2b2d2b;
+    transform: translateY(-1px);
+  }
+}
+
+/*----------------------------------TELEFONAS---------------------------------*/
+
+@media only screen and (max-width: 767px) {
+
+  /*----------------HEADER-------------------*/
+  
+  html, body { overflow-x: hidden; }
+
+  header{
+    height: 170px;
+    padding-top: 10px;
+    justify-items: center;
+  }
+  .tankai_logo{
+    display: none !important;
+  }
+  .logo {
+    height: 120px;
+    padding-bottom: 10%;
+  }
+  .tankai_header {
+    gap: 10%;
+    align-items: center;
+    padding-left: 10%;
+    padding-top: 8%;
+    justify-items: center;
+  }
+
+  .pavadinimas{
+    font-size: 40px;
+  
+    text-align: center;
+  }
+
+  /*----------------MAIN-------------------*/
+
+  main{
+    height: auto;
+  }
+  
+  .antraste_tekstas{
+    font-size: 28px;
+    padding: 10px;
+  }
+  .pgr_info {
+    display: none;
+  }
+  .tech_pavadinimas {
+    margin: 15px 0 40px;
+  }
+  .pgr_info_tel {
+     display: none;
+  }
+  .pirmas {
+    align-items: center !important;
+  }
+  .pirmas img{
+    height: 210px;
+    width: 310px;  
+    align-items: center !important;
+  }
+  .pgr_info_tel2 {
+     display: grid;
+      grid-template-columns: 1fr; 
+      justify-items: center; 
+  }
+  /* užvedu pelę */
+  .pgr_info_tel2 img:hover{  
+    box-shadow: 0 6px 16px #2b2d2b;
+    transform: translateY(-1px);
+  }
+}

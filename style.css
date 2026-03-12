@@ -1,0 +1,551 @@
+html, body, div, span, applet, object, iframe,
+h1, h2, h3, h4, h5, h6, p, blockquote, pre,
+a, abbr, acronym, address, big, cite, code,
+del, dfn, em, img, ins, kbd, q, s, samp,
+small, strike, strong, sub, sup, tt, var,
+b, u, i, center,
+dl, dt, dd, ol, ul, li,
+form, label,
+table, caption, tbody, tfoot, thead, tr, th, td,
+article, aside, canvas, details, embed,
+figure, figcaption, footer, header, hgroup,
+menu, nav, output, ruby, section, summary,
+time, mark, audio, video {
+    margin: 0;
+    padding: 0;
+    border: 0;
+    font-size: 100%;
+    font: inherit;
+    vertical-align: baseline;
+}
+:root {
+--header-background-color: #acbcac;
+--main-background-color: #626a62;
+--footer-background-color: #2b2d2b; 
+}
+
+body {
+
+    font-family:  'Impact','Anton', sans-serif;
+}
+
+/*----------------------------------HEADER---------------------------------*/
+
+html, body { overflow-x: hidden; }
+
+header { 
+  background-color: var(--header-background-color);
+  height: 200px;
+  padding-left: 9%;
+  padding-top: 50px;
+  position: relative;
+  
+}
+.TEL{
+  display: none;
+}
+nav {
+    display: flex;
+    align-items: center;
+    max-width: 90%;       
+}
+
+/* užvedu pelę */
+nav a:hover{  
+  filter: drop-shadow(0 2px 6px #626a62);
+}
+
+.logo {
+  position: absolute;
+  left: 7%;            /* kur padėti logotipą */
+  top: 45%;
+  transform: translate(-40%,-50%);
+  width: 37%;          /* dydis */
+  z-index: 5;            /* virš kitų */
+}
+.logo img {
+    display: flex;
+    width: auto;
+    height: 205px;
+}
+
+.logo_video{
+   padding-top: 4%;
+    max-width: 100%;
+    height: auto; 
+    display: block;
+    width: 100%;  
+    
+}
+
+.RDH{
+  font-family: 'Impact', sans-serif;
+  font-weight: 900;
+  letter-spacing: 0.1em;
+  font-size: 50px;
+  line-height: 1;
+  margin: 0;                 
+  color: #2b2d2b;
+  margin-left: 10%; 
+}
+
+.navigacija {
+    margin-left: auto;       /* pastumia visą bloką į dešinę */
+    display: flex;
+    align-items: center;
+    gap: 40px;                /*vienodi tarpai*/
+}
+
+.navigacija img{
+    display: block;
+    width: 93px;             
+    height: auto;
+}
+    
+
+.funkciju_langas {
+    width:50px;
+    height:35px; 
+    background-color: var(--footer-background-color);
+    position:absolute;
+    right: 0%;
+    top:0%; 
+    display:flex;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+    flex-direction:row;
+    align-items: center;
+    
+}
+.funkciju_langas img {
+    width:25px;
+    height:auto;
+}
+
+/*----------------------------------MAIN---------------------------------*/
+
+main{
+  background-color: var(--main-background-color);
+  background-image: url("./images/header/RDH_fono.png");
+  background-size: 550px auto;
+  background-position: center;
+  background-repeat: no-repeat;
+  
+  height: 700px;
+  padding-top: 40px;
+}
+
+.antraste{
+  position: relative;
+  min-height: 46px;  
+}
+
+.antraste_tekstas{
+  position: relative; 
+  z-index: 1;    /* virš obj */
+  margin: 0;
+  text-align: center;
+  font-weight: 900;
+  font-size: 72px; 
+  color: #2b2d2b;                      
+  filter: drop-shadow(1px 2px 3px);          /* kelių sluoksnių šešėlis */
+}
+
+.pgr_info {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr; /* trys lygūs stulpeliai */
+  gap: 6%;
+  max-width: 1500px;
+  margin: 24px auto;                  /* centruoja bloką */
+  padding: 16px;
+}
+
+.pgr_info img{
+  display: block;
+  width: 100%;
+  height: auto;
+  max-height: 240px;                  
+  object-fit: contain;
+  margin: 0 auto 8px;
+}
+
+.tech_pavadinimas{ 
+  padding-top: 4%;
+  margin:10px 0;
+  font-size:35px;
+  text-align:center;
+  color: #2b2d2b;
+ }
+
+.tech_pavadinimas2{ 
+  margin:10px 0;
+  font-size:35px;
+  text-align:center;
+  color: #2b2d2b;
+ }
+
+ .aprasymas{ 
+  margin:0 0 10px;
+  line-height:1.50;
+  text-align:center;
+  color: #2b2d2b;
+}
+
+.daugiau{ 
+  display:inline-block;
+  padding:8px 12px;
+  text-decoration:none;
+  background: #acbcac;
+  color: #2b2d2b;
+  border-radius:6px;
+  margin:0 auto 8px;
+
+
+}
+
+/* užvedu pelę */
+.daugiau:hover{  
+  box-shadow: 0 6px 16px #2b2d2b;
+  transform: translateY(-1px);
+}
+
+.trecias{ 
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  padding:8px; 
+  
+}
+
+.RDH_aprasymas{
+  font-size: 30px;
+  margin:0;
+  line-height: 1.5;
+  text-align:center;
+  color: #2b2d2b;
+}
+
+
+/*----------------------------------FOOTER---------------------------------*/
+
+footer{
+  background-color: var(--footer-background-color);
+  height: 100px;
+}
+
+.footer {
+  color:#fff;
+  text-align: center;
+  padding-top: 20px;
+  font-size: 14px;
+}
+
+/*----------------------------------PRINT---------------------------------*/
+@media print {
+
+  /* A4 + Word paraštės */
+  @page {
+    size: A4 portrait;
+    margin: 2.54cm; /* Word standartas */
+  }
+
+  /* Šriftas ir bazė */
+  html, body {
+    color: #000 !important;     /* juodas tekstas */
+    background: #fff !important;
+  }
+
+  /* Paslėpti nereikalingus elementus */
+  header, nav, .site-header, .navigacija,
+  .logo, .logo_video,
+   video, iframe, .hero-3, .nato_juosta,
+  .sidebar, .footer-links, .site-footer,
+  .no-print,  .forma, .daugiau {
+    display: none !important;
+  }
+
+  /* Turinys – maksimalus plotis, gražūs paraštės viduje */
+  main, .pgr_info, .antraste, section, article, .pirmas, .antras, .antraste_tekstas{
+    max-width: 100% !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    background: transparent !important;
+    box-shadow: none !important;
+    transform: none;
+  }
+  main{
+    height: 720px;
+  }
+  .antraste_tekstas, .antraste_kontaktai, .antraste_p, .antraste_sarasas, .footer, .pgr_info, .pirmas, .antras, .tech_pavadinimas, 
+  .antraste, .NATO, .CSTO, .tech_pavadinimas2, .RDH_aprasymas{
+    font-size: medium;
+    margin: 25px 0 0 0; 
+    line-height: 1;
+    text-align:center;
+    font-family: 'Times New Roman', Times, serif;
+  }
+
+  .antraste_tekstas {
+    filter: none;
+  }
+  
+  
+  
+.pgr_info img:hover{  
+  box-shadow: none;
+  transform: none;
+}
+
+}
+
+/*----------------------------------PLANČETINIS---------------------------------*/
+
+@media (min-width: 768px) and (max-width: 1024px) {
+
+  /*----------------HEADER-------------------*/
+
+  html, body { overflow-x: hidden; }
+  
+  header{
+    height: auto;
+    padding-top: 20px;
+  }
+  .navigacija{
+    display: none !important;
+  }
+
+  .logo_video{
+    padding-top: 12%;
+    max-width: 100%;
+    height: auto; 
+    display: block;
+    width: 100%;  
+  
+  }
+
+  .logo {
+    position: absolute;
+    left: 12%;            /* kur padėti logotipą */
+    top: 35%;
+    transform: translate(-40%,-50%);
+    width: 60%;          /* dydis */
+    z-index: 5;            /* virš kitų */
+  }
+  .RDH{
+    font-family: 'Impact', sans-serif;
+    font-weight: 900;
+    letter-spacing: 0.1em;
+    font-size: 50px;
+    line-height: 1;
+    margin: 0 0 20px;                 /* nesiremia į logą dėl padding-left */
+    color: #2b2d2b;
+    margin-left: 25%; 
+  }
+
+
+
+  .TEL{
+    display: block;
+    max-width: 400px; 
+    margin: 0 auto; 
+    padding: 8px 25%;
+    z-index: 10;
+  }
+
+  /* hamburger mygtukas */
+  .nav-toggle{ 
+    display:none; 
+  }
+
+  .burger{
+    width: 70px; 
+    height: 50px; 
+    display: inline-flex;
+    flex-direction: column; 
+    justify-content: space-between;
+    cursor: pointer;
+  }
+  .burger span{
+    height: 10px; 
+    border-radius: 2px;
+    background: #2b2d2b; 
+    display: block;
+    transition: transform .2s, opacity .2s;
+  }
+
+  /* meniu – uždarytas */
+  .hamburger{
+    font-size: 18pt;
+    margin: 6px 0 0; 
+    padding: 0;
+    max-height: 0; 
+    overflow: hidden;       /* čia „užsklendžiam“ */
+    transition: max-height .25s ease;
+    border: 1px solid #acbcac;
+    border-radius: 8px;
+    background: #2b2d2b;
+    position: absolute;
+  }
+
+  /* meniu nuorodos */
+  .hamburger a{
+    display: block; 
+    padding: 12px 14px; 
+    text-decoration: none;
+    color: #acbcac;
+  }
+
+  /* kai pažymėta – atidarom žemyn */
+  .nav-toggle:checked ~ .hamburger{ 
+    max-height: 600px; 
+  }
+
+  /*----------------MAIN-------------------*/
+
+  main{
+    height: 1000px;
+  }
+
+  .antraste_tekstas{
+    font-size: 50px;
+  }
+  .pgr_info {
+    display: grid;
+    grid-template-columns: 1fr 1fr; 
+  }
+  .trecias{ 
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    padding:8px; 
+    width: 200%;
+  
+  }
+}
+
+/*----------------------------------TELEFONAS---------------------------------*/
+
+@media only screen and (max-width: 767px) {
+
+  /*----------------HEADER-------------------*/
+  
+  html, body { overflow-x: hidden; }
+
+  header{
+    height: 170px;
+    padding-top: 20px;
+  }
+  .navigacija, .logo, .antras{
+    display: none !important;
+  }
+
+  .logo_video{
+    padding-top: 12%;
+    max-width: 100%;
+    height: auto; 
+    display: block;
+    width: 100%;  
+  
+  }
+
+  .logo {
+    position: absolute;
+    left: 12%;            /* kur padėti logotipą */
+    top: 35%;
+    transform: translate(-40%,-50%);
+    width: 80%;          /* dydis */
+    z-index: 5;            /* virš kitų */
+  }
+  .RDH{
+    font-family: 'Impact', sans-serif;
+    font-weight: 900;
+    letter-spacing: 0.1em;
+    font-size: 50px;
+    line-height: 1;
+    margin: 0 0 20px;                 /* nesiremia į logą dėl padding-left */
+    color: #2b2d2b;
+    margin-left: 0; 
+  }
+
+
+
+  .TEL{
+    display: block;
+    max-width: 400px; 
+    margin: 0 auto; 
+    padding: 3% 10%;
+    z-index: 10;
+  }
+
+  /* hamburger mygtukas */
+  .nav-toggle{ 
+    display:none; 
+  }
+
+  .burger{
+    width: 60px; 
+    height: 40px; 
+    display: inline-flex;
+    flex-direction: column; 
+    justify-content: space-between;
+    cursor: pointer;
+  }
+  .burger span{
+    height: 9px; 
+    border-radius: 2px;
+    background: #2b2d2b; 
+    display: block;
+    transition: transform .2s, opacity .2s;
+  }
+
+  /* meniu – uždarytas */
+  .hamburger{
+    font-size: 18pt;
+    margin: 3px 0 0; 
+    padding: 0;
+    right: 2px;
+    max-height: 0; 
+    overflow: hidden;       /* čia „užsklendžiam“ */
+    transition: max-height .25s ease;
+    border: 1px solid #acbcac;
+    border-radius: 8px;
+    background: #2b2d2b;
+    position: absolute;
+  }
+
+  /* meniu nuorodos */
+  .hamburger a{
+    display: block; 
+    padding: 12px 14px; 
+    text-decoration: none;
+    color: #acbcac;
+    margin-right: 70px;
+  }
+
+  /* kai pažymėta – atidarom žemyn */
+  .nav-toggle:checked ~ .hamburger{ 
+    max-height: 600px; 
+  }
+
+  /*----------------MAIN-------------------*/
+
+  main{
+    height: 1000px;
+  }
+
+  .antraste_tekstas{
+    font-size: 35px;
+  }
+  .pgr_info {
+    display: grid;
+    grid-template-columns: 1fr; 
+  }
+  .trecias{ 
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    padding:1px; 
+    width: 100%;
+  }
+  
+}

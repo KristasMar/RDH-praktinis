@@ -1,0 +1,510 @@
+html, body, div, span, applet, object, iframe,
+h1, h2, h3, h4, h5, h6, p, blockquote, pre,
+a, abbr, acronym, address, big, cite, code,
+del, dfn, em, img, ins, kbd, q, s, samp,
+small, strike, strong, sub, sup, tt, var,
+b, u, i, center,
+dl, dt, dd, ol, ul, li,
+form, label,
+table, caption, tbody, tfoot, thead, tr, th, td,
+article, aside, canvas, details, embed,
+figure, figcaption, footer, header, hgroup,
+menu, nav, output, ruby, section, summary,
+time, mark, audio, video {
+    margin: 0;
+    padding: 0;
+    border: 0;
+    font-size: 100%;
+    font: inherit;
+    vertical-align: baseline;
+}
+:root {
+--header-background-color: #acbcac;
+--main-background-color: #626a62;
+--footer-background-color: #2b2d2b; 
+}
+
+body {
+
+    font-family:  'Impact','Anton', sans-serif;
+}
+
+/*----------------------------------HEADER---------------------------------*/
+
+html, body { overflow-x: hidden; }
+
+header { 
+  background-color: var(--header-background-color);
+  height: 250px;
+}
+nav {
+    display: flex;
+    align-items: center;
+    max-width: 65%;      
+}
+
+.tankai_header{
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  align-items: center;
+  gap: 30%;
+  max-width: 100%;
+  margin: 0 auto;      /* centre puslapyje */
+  padding-top: 20px;
+}
+
+.logo img {
+    display: block;
+    width: auto;
+    height: 205px;
+    object-fit: contain;
+}
+
+.pavadinimas{
+  margin: 0;
+  text-align: center;
+  font-family: 'Impact', sans-serif;
+  font-weight: 900;
+  letter-spacing: 0.2em;
+  font-size: 100px;
+  white-space: nowrap; 
+  color: #2b2d2b;
+}
+
+.tankai_logo img {
+   display: block;
+    width: auto;
+    height: 205px;
+    object-fit: contain;
+}
+
+.funkciju_langas {
+    width:50px;
+    height:35px; 
+    background-color: var(--footer-background-color);
+    position:absolute;
+    right: 0%;
+    top:0%; 
+    display:flex;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+    flex-direction:row;
+    align-items: center;
+    
+}
+.funkciju_langas img {
+    width:25px;
+    height:auto;
+}
+
+/*----------------------------------MAIN---------------------------------*/
+
+main{
+  background-color: var(--main-background-color);
+  background-image: url("../images/header/about_fonas.png");
+  background-size: 550px auto;
+  background-position: center;
+  background-repeat: no-repeat;
+  
+  height: 3600px;
+  padding-top: 40px;
+}
+
+.antraste{
+  max-width: 900px;
+  margin: 24px auto;
+  padding: 0 16px;
+  font-family: 'Impact', sans-serif;
+  color: #2b2d2b;
+ 
+}
+.antraste_p{ 
+  margin: 25px 0 8px; 
+  font-size: 30px; 
+  font-weight: 800;
+  text-align: center; 
+}
+.antraste_tekstas{ 
+  margin: 0 0 12px; 
+  line-height: 1.5;
+  font-size: 30px;
+  text-align:center;
+ }
+
+.antraste_sarasas{
+  margin: 30px 20px 12px;
+  padding-bottom: 20px;
+  text-align:center;
+  font-size: 25px;
+}
+.antraste_sarasas li{ 
+  margin: 15px 30%; 
+  
+}
+
+.antraste_kontaktai{
+  padding-top: 30px;
+  text-align:center;
+  font-size: 20px;
+}
+
+.antraste_kontaktai a{
+  color: inherit;
+  text-decoration: underline;
+  text-align:center;
+}
+
+.logo_video {
+  max-width: 100%;
+  height: auto; 
+  display: block;
+  width: 70%;
+  margin: 0 auto;   /* centruoja */   
+}
+
+.map {
+    max-width: 1200px;
+    padding: 0 16px; 
+    display: block;
+    margin: 24px auto;
+
+  }
+  .map iframe{
+    display: block;
+    width: 80%;
+    padding-left: 10%;
+    height: 500px;            
+    min-height: 320px;       
+    border: 0;
+  }
+.map_tel, .map_tel2{
+  display: none;
+}
+
+.forma{
+  max-width: 900px;
+  margin: 24px auto;
+  padding: 16px;
+  color: #2b2d2b;
+}
+
+.formos_kelias{
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 14px 20px;
+}
+
+.laukas{ 
+  display: flex; 
+  flex-direction: column; 
+}
+
+.set{ 
+  grid-column: 1 / -1; 
+}
+
+label, legend{ 
+  font-weight: 800; 
+  margin-bottom: 6px; 
+}
+
+.hint{ 
+  opacity:.75; 
+  font-size: 12px; 
+  margin-top: 4px; 
+}
+
+input, textarea{
+  padding: 10px 12px;
+  border: 2px solid #acbcac;
+  border-radius: 8px;
+  background: #fff;
+  font: inherit;
+}
+
+textarea{ 
+  resize: vertical; 
+}
+
+/* tikrinimas */
+input:required:invalid, textarea:required:invalid{ border-color:#d03b3b; }
+input:required:valid,   textarea:required:valid  { border-color:#2b8a3e; }
+
+.mygtukas{
+  padding: 10px 16px;
+  border-radius: 10px;
+  background: #acbcac;
+  color:#2b2d2b;
+  font-family: 'Impact', sans-serif;
+  border: none;
+  font-weight: 800;
+  cursor: pointer;
+  transition: transform .15s, box-shadow .15s;
+}
+.mygtukas:hover{
+  transform: translateY(-1px);
+  box-shadow: 0 6px 16px rgba(0,0,0,.2);
+}
+.isvalyti{
+  background: transparent;
+  color:#2b2d2b;
+  border:2px solid #2b2d2b;
+}
+
+/*----------------------------------FOOTER---------------------------------*/
+
+footer{
+  background-color: var(--footer-background-color);
+  height: 100px;
+}
+
+.footer {
+  color:#fff;
+  text-align: center;
+  padding-top: 20px;
+  font-size: 14px;
+}
+
+
+/*----------------------------------PRINT---------------------------------*/
+@media print {
+
+  /* A4 + Word paraštės */
+  @page {
+    size: A4 portrait;
+    margin: 2.54cm; /* Word standartas */
+  }
+
+  /* Šriftas ir bazė */
+  html, body {
+    color: #000 !important;     /* juodas tekstas */
+    background: #fff !important;
+  }
+
+  /* Paslėpti nereikalingus elementus */
+  header, nav, .site-header, .navigacija,
+  .logo, .logo_video,
+   video, iframe, .hero-3, .nato_juosta,
+  .sidebar, .footer-links, .site-footer,
+  .no-print,  .forma {
+    display: none !important;
+  }
+
+  /* Turinys – maksimalus plotis, gražūs paraštės viduje */
+  main, .pgr_info, .antraste, section, article {
+    max-width: 100% !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    background: transparent !important;
+    box-shadow: none !important;
+  }
+  main{
+    height: 820px;
+  }
+  .antraste_tekstas, .antraste_kontaktai, .antraste_p, .antraste_sarasas, .footer {
+    font-size: medium;
+    margin: 0 0 12px; 
+    line-height: 1;
+    text-align:center;
+    font-family: 'Times New Roman', Times, serif;
+  }
+
+}
+
+  /*----------------------------------PLANČETINIS---------------------------------*/
+
+@media (min-width: 768px) and (max-width: 1024px) {
+
+  /*----------------HEADER-------------------*/
+
+  html, body { overflow-x: hidden; }
+  
+  header{
+    height: 200px;
+    padding-top: 20px;
+  }
+  
+
+  .pavadinimas{
+    font-size: 60px;
+    margin: 0;
+    text-align: center;      /* tekstas centre */
+    justify-self: center; 
+  }
+
+  .tankai_header {
+    gap: 13%;
+    grid-template-columns: auto 1fr auto;
+    align-items: center;
+    margin-left: 15%;
+  }
+
+  .tankai_header img {
+   display: block;
+    width: auto;
+    height: 150px;
+    object-fit: contain;
+  }
+
+  /*----------------MAIN-------------------*/
+
+  main{
+    height: 3400px;
+  }
+  .pgr_info_tel {
+     display: grid;
+      grid-template-columns: 1fr 1fr;
+  }
+  .tech_pavadinimas {
+    margin: 118px 0 60px;
+  }
+  .tech_pavadinimas1 {
+    margin:58px 0 58px;
+    font-size:50px;
+    text-align:center;
+    color: #2b2d2b;
+    letter-spacing: 0.1em;
+  }
+  .map, .map_tel2 {
+    display: none;
+  }
+  .map_tel {
+    max-width: 800px;
+    padding: 0 16px; 
+    display: block;
+    margin: 24px auto;
+
+  }
+  .map_tel iframe{
+    display: block;
+    width: 80%;
+    padding-left: 10%;
+    height: 400px;            
+    min-height: 320px;       
+    border: 0;
+  }
+  .pgr_info_tel img{
+    padding-left: 5%;
+  }
+  .antraste_tekstas{
+    font-size: 35px;
+  }
+  .pgr_info {
+    display: none;
+  }
+  .pirmas img{
+    height: 180px;
+    width: 320px;  
+  }
+  /* užvedu pelę */
+  .pgr_info_tel img:hover{  
+    box-shadow: 0 6px 16px #2b2d2b;
+    transform: translateY(-1px);
+  }
+}
+
+/*----------------------------------TELEFONAS---------------------------------*/
+
+@media only screen and (max-width: 767px) {
+
+  /*----------------HEADER-------------------*/
+  
+  html, body { overflow-x: hidden; }
+
+  header{
+    height: 170px;
+    padding-top: 10px;
+    justify-items: center;
+  }
+  .tankai_logo{
+    display: none !important;
+  }
+  .logo {
+    height: 120px;
+    padding-bottom: 10%;
+  }
+  .tankai_header {
+    gap: 10%;
+    align-items: center;
+    padding-left: 10%;
+    padding-top: 8%;
+    justify-items: center;
+  }
+
+  .pavadinimas{
+    font-size: 40px;
+    letter-spacing: 0.12em;
+    text-align: center;
+  }
+  
+
+  /*----------------MAIN-------------------*/
+
+  main{
+    height: auto;
+  }
+  
+  .antraste_tekstas{
+    font-size: 28px;
+    padding: 10px;
+  }
+  .pgr_info {
+    display: none;
+  }
+  .tech_pavadinimas {
+    margin: 15px 0 40px;
+  }
+  .pgr_info_tel {
+     display: none;
+  }
+  .pirmas {
+    align-items: center !important;
+  }
+  .map, .map_tel{
+    display: none;
+  }
+  .map_tel2 {
+    max-width: 700px;
+    padding: 0 16px; 
+    display: block;
+    margin: 24px auto;
+
+  }
+  .map_tel2 iframe{
+    display: block;
+    width: 80%;
+    padding-left: 10%;
+    height: 200px;            
+    min-height: 320px;       
+    border: 0;
+  }
+  .formos_kelias{
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 14px 20px;
+  }
+  .pirmas img{
+    height: 210px;
+    width: 310px;  
+    align-items: center !important;
+  }
+  .pgr_info_tel2 {
+     display: grid;
+      grid-template-columns: 1fr; 
+      justify-items: center; 
+  }
+  /* užvedu pelę */
+  .pgr_info_tel2 img:hover{  
+    box-shadow: 0 6px 16px #2b2d2b;
+    transform: translateY(-1px);
+  }
+  .antraste_tekstas, .antraste_sarasas, .antraste_kontaktai, .antraste_p{
+    font-size: 20px;
+  }
+  .forma{
+    margin: 0;
+  }
+  .antraste{
+    margin: 0;
+  }
+}
