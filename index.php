@@ -79,8 +79,10 @@ $template = str_replace("{{RDH3}}", $header['RDH3'], $template);
 
 // PAGRINDINIS duomenys
 $template = str_replace("{{antraste_tekstas}}", $pagrindinis['antraste_tekstas'], $template);
+$template = str_replace("{{foto1}}", $pagrindinis['foto1'], $template);
 $template = str_replace("{{tech_pavadinimas1}}", $pagrindinis['tech_pavadinimas1'], $template);
 $template = str_replace("{{aprasymas1}}", $pagrindinis['aprasymas1'], $template);
+$template = str_replace("{{foto2}}", $pagrindinis['foto2'], $template);
 $template = str_replace("{{tech_pavadinimas2}}", $pagrindinis['tech_pavadinimas2'], $template);
 $template = str_replace("{{aprasymas2}}", $pagrindinis['aprasymas2'], $template);
 $template = str_replace("{{RDH_aprasymas}}", $pagrindinis['RDH_aprasymas'], $template);

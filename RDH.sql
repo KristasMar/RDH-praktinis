@@ -3,7 +3,7 @@
 -- https://www.phpmyadmin.net/
 --
 -- Host: localhost
--- Generation Time: Mar 13, 2026 at 12:17 PM
+-- Generation Time: Mar 13, 2026 at 09:22 PM
 -- Server version: 10.4.28-MariaDB
 -- PHP Version: 8.2.4
 
@@ -212,15 +212,17 @@ CREATE TABLE `pagrindinis` (
   `aprasymas2` text NOT NULL,
   `daugiau` varchar(100) NOT NULL,
   `RDH_aprasymas` text NOT NULL,
-  `antraste_tekstas` varchar(200) NOT NULL
+  `antraste_tekstas` varchar(200) NOT NULL,
+  `foto1` varchar(200) NOT NULL,
+  `foto2` varchar(200) NOT NULL
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_general_ci;
 
 --
 -- Dumping data for table `pagrindinis`
 --
 
-INSERT INTO `pagrindinis` (`id`, `tech_pavadinimas1`, `aprasymas1`, `tech_pavadinimas2`, `aprasymas2`, `daugiau`, `RDH_aprasymas`, `antraste_tekstas`) VALUES
-(1, 'LEOPARD 2A6', '„Leopard 2A6“ buvo vienas didžiausių „Leopard 2“ serijos modernizavimo šuolių – jis turi naujus kompozicinius šarvus aplink bokštelį, įskaitant galimybę pridėti ERA....', 'BTR - 80A', 'BTR-80A — tai patobulintas BTR-80, aprūpintas BPPU bokštu ir sustiprintas 30 mm patranka; tai padidina įprasto BTR-80 kovinį pajėgumą.', 'Sužinoti daugiau', 'Recce Defense Hub - tai edukacinė ir duomenimis paremta platforma, skirta padėti kariams ir gynybos specialistams susipažinti su šiuolaikine karine technika bei jos panaudojimu įvairiomis kovos sąlygomis.', 'Tyrinėkite karinių technologijų pasaulį');
+INSERT INTO `pagrindinis` (`id`, `tech_pavadinimas1`, `aprasymas1`, `tech_pavadinimas2`, `aprasymas2`, `daugiau`, `RDH_aprasymas`, `antraste_tekstas`, `foto1`, `foto2`) VALUES
+(1, 'LEOPARD 2A6', '„Leopard 2A6“ buvo vienas didžiausių „Leopard 2“ serijos modernizavimo šuolių – jis turi naujus kompozicinius šarvus aplink bokštelį, įskaitant galimybę pridėti ERA....', 'BTR - 80A', 'BTR-80A — tai patobulintas BTR-80, aprūpintas BPPU bokštu ir sustiprintas 30 mm patranka; tai padidina įprasto BTR-80 kovinį pajėgumą.', 'Sužinoti daugiau', 'Recce Defense Hub - tai edukacinė ir duomenimis paremta platforma, skirta padėti kariams ir gynybos specialistams susipažinti su šiuolaikine karine technika bei jos panaudojimu įvairiomis kovos sąlygomis.', 'Tyrinėkite karinių technologijų pasaulį', 'Leopard2A6.png', 'BTR-80A.png');
 
 -- --------------------------------------------------------
 

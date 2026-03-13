@@ -18,7 +18,6 @@ if (!isset($_SESSION['admin_id'])) {
 
     <ul>
         <li><a href="redaguoti_pagrindini.php">Redaguoti pagrindinį puslapį</a></li>
-        <li><a href="redaguoti_tankus.php">Redaguoti tankų puslapį</a></li>
         <li><a href="logout.php">Atsijungti</a></li>
     </ul>
 </body>
