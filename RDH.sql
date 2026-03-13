@@ -3,7 +3,7 @@
 -- https://www.phpmyadmin.net/
 --
 -- Host: localhost
--- Generation Time: Mar 13, 2026 at 09:25 AM
+-- Generation Time: Mar 13, 2026 at 12:17 PM
 -- Server version: 10.4.28-MariaDB
 -- PHP Version: 8.2.4
 
@@ -20,6 +20,25 @@ SET time_zone = "+00:00";
 --
 -- Database: `RDH`
 --
+
+-- --------------------------------------------------------
+
+--
+-- Table structure for table `admin`
+--
+
+CREATE TABLE `admin` (
+  `id` int(11) NOT NULL,
+  `vartotojo_vardas` varchar(200) NOT NULL,
+  `slaptazodis` varchar(200) NOT NULL
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_general_ci;
+
+--
+-- Dumping data for table `admin`
+--
+
+INSERT INTO `admin` (`id`, `vartotojo_vardas`, `slaptazodis`) VALUES
+(1, 'admin', '$2y$10$OOVD/7Sp8wa4dG3o/9dcCe1gtN1oImMPeHh0nbSDCfwNoREABJcky');
 
 -- --------------------------------------------------------
 
@@ -230,6 +249,12 @@ INSERT INTO `tankai` (`id`, `antraste_tekstas`, `NATO`, `tech_pavadinimas1`, `CS
 --
 
 --
+-- Indexes for table `admin`
+--
+ALTER TABLE `admin`
+  ADD PRIMARY KEY (`id`);
+
+--
 -- Indexes for table `apie_mus`
 --
 ALTER TABLE `apie_mus`
@@ -280,6 +305,12 @@ ALTER TABLE `tankai`
 --
 -- AUTO_INCREMENT for dumped tables
 --
+
+--
+-- AUTO_INCREMENT for table `admin`
+--
+ALTER TABLE `admin`
+  MODIFY `id` int(11) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=2;
 
 --
 -- AUTO_INCREMENT for table `apie_mus`
