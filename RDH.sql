@@ -3,7 +3,7 @@
 -- https://www.phpmyadmin.net/
 --
 -- Host: localhost
--- Generation Time: Mar 12, 2026 at 11:39 PM
+-- Generation Time: Mar 13, 2026 at 09:25 AM
 -- Server version: 10.4.28-MariaDB
 -- PHP Version: 8.2.4
 
@@ -24,6 +24,41 @@ SET time_zone = "+00:00";
 -- --------------------------------------------------------
 
 --
+-- Table structure for table `apie_mus`
+--
+
+CREATE TABLE `apie_mus` (
+  `id` int(11) NOT NULL,
+  `t1` text NOT NULL,
+  `t2` text NOT NULL,
+  `p1` varchar(200) NOT NULL,
+  `li1` varchar(200) NOT NULL,
+  `li2` varchar(200) NOT NULL,
+  `li3` varchar(200) NOT NULL,
+  `li4` varchar(200) NOT NULL,
+  `t3` text NOT NULL,
+  `t4` text NOT NULL,
+  `t5` text NOT NULL,
+  `i1` varchar(100) NOT NULL,
+  `p2` varchar(200) NOT NULL,
+  `li5` varchar(200) NOT NULL,
+  `li6` varchar(200) NOT NULL,
+  `li7` varchar(200) NOT NULL,
+  `li8` varchar(200) NOT NULL,
+  `li9` varchar(200) NOT NULL,
+  `li10` varchar(200) NOT NULL
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_general_ci;
+
+--
+-- Dumping data for table `apie_mus`
+--
+
+INSERT INTO `apie_mus` (`id`, `t1`, `t2`, `p1`, `li1`, `li2`, `li3`, `li4`, `t3`, `t4`, `t5`, `i1`, `p2`, `li5`, `li6`, `li7`, `li8`, `li9`, `li10`) VALUES
+(1, 'Recce Defense Hub – tai edukacinė ir duomenimis paremta platforma, skirta padėti kariams ir gynybos specialistams susipažinti su šiuolaikine karine technika bei jos panaudojimu įvairiomis kovos sąlygomis.', 'Mūsų misija – rengti ir mokyti karius, kad jie gebėtų atpažinti, suprasti ir vertinti įvairių tipų karinę techniką – nuo tankų ir pėstininkų kovos mašinų iki artilerijos bei oro gynybos sistemų.', 'Šioje platformoje galima:', 'Susipažinti su išsamiais karinės technikos duomenimis ir vizualizacijomis.', 'Sužinoti apie technikos taikymą realiuose konfliktuose.', 'Atlikti palyginimus tarp NATO ir CSTO sistemų.', 'Spręsti interaktyvius testus ir užduotis, leidžiančius pasitikrinti bei tobulinti žinias.', 'Recce Defense Hub jungia tikrus techninius duomenis, analizes ir vizualines simuliacijas, kad sukurtų realistišką mokymosi patirtį kariams ir gynybos srities entuziastams.', 'Tai ne tik informacinė svetainė – tai mokymosi aplinka, padedanti lavinti situacinį suvokimą ir technikos atpažinimo gebėjimus įvairiomis sąlygomis.', 'Dėl bendradarbiavimo, grįžtamojo ryšio ar mokymų galite kreiptis el. paštu:', 'info@RDH.com', 'Temos, kurias apimame', 'Tankai (MBT)', 'Pėstininkų kovos mašinos (IFV / APC)', 'Artilerija ir raketų sistemos (MLRS)', 'Oro gynyba (SHORAD / IADS)', 'Bepiločiai (UAV/UGV) ir anti-drone priemonės', 'Logistika, remontas ir aprūpinimas');
+
+-- --------------------------------------------------------
+
+--
 -- Table structure for table `footer`
 --
 
@@ -40,6 +75,31 @@ CREATE TABLE `footer` (
 
 INSERT INTO `footer` (`id`, `sukis`, `kontaktai`, `copy`) VALUES
 (1, 'Recce Defense Hub — pristato šiandieniniuose konfliktuose naudojamą karinę techniką.', 'Kontaktai: info@RDH.com<', '© 2025 Recce Defense Hub');
+
+-- --------------------------------------------------------
+
+--
+-- Table structure for table `galerija`
+--
+
+CREATE TABLE `galerija` (
+  `id` int(11) NOT NULL,
+  `p1` varchar(100) NOT NULL,
+  `p2` varchar(100) NOT NULL,
+  `p3` varchar(100) NOT NULL,
+  `p4` varchar(100) NOT NULL,
+  `p5` varchar(100) NOT NULL,
+  `p6` varchar(100) NOT NULL,
+  `p7` varchar(100) NOT NULL,
+  `p8` varchar(100) NOT NULL
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_general_ci;
+
+--
+-- Dumping data for table `galerija`
+--
+
+INSERT INTO `galerija` (`id`, `p1`, `p2`, `p3`, `p4`, `p5`, `p6`, `p7`, `p8`) VALUES
+(1, 'MI-28N', 'AH-64', 'BOXER', 'AH-64', 'BTR-80A', '2S19', 'D-20', 'AH-64');
 
 -- --------------------------------------------------------
 
@@ -76,15 +136,17 @@ CREATE TABLE `header` (
   `RDH2` varchar(100) NOT NULL,
   `RDH3` varchar(100) NOT NULL,
   `tankai_pavadinimas` varchar(100) NOT NULL,
-  `leopard_2a6_pavadinimas` varchar(100) NOT NULL
+  `leopard_2a6_pavadinimas` varchar(100) NOT NULL,
+  `galerija_pavadinimas` varchar(100) NOT NULL,
+  `apie_mus_pavadinimas` varchar(100) NOT NULL
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_general_ci;
 
 --
 -- Dumping data for table `header`
 --
 
-INSERT INTO `header` (`id`, `title`, `RDH1`, `RDH2`, `RDH3`, `tankai_pavadinimas`, `leopard_2a6_pavadinimas`) VALUES
-(1, 'RECCE DEFENCE HUB', 'RECCE', 'DEFENCE', 'HUB', 'TANKAI', 'LEOPARD 2A6');
+INSERT INTO `header` (`id`, `title`, `RDH1`, `RDH2`, `RDH3`, `tankai_pavadinimas`, `leopard_2a6_pavadinimas`, `galerija_pavadinimas`, `apie_mus_pavadinimas`) VALUES
+(1, 'RECCE DEFENCE HUB', 'RECCE', 'DEFENCE', 'HUB', 'TANKAI', 'LEOPARD 2A6', 'GALERIJA', 'APIE MUS');
 
 -- --------------------------------------------------------
 
@@ -168,9 +230,21 @@ INSERT INTO `tankai` (`id`, `antraste_tekstas`, `NATO`, `tech_pavadinimas1`, `CS
 --
 
 --
+-- Indexes for table `apie_mus`
+--
+ALTER TABLE `apie_mus`
+  ADD PRIMARY KEY (`id`);
+
+--
 -- Indexes for table `footer`
 --
 ALTER TABLE `footer`
+  ADD PRIMARY KEY (`id`);
+
+--
+-- Indexes for table `galerija`
+--
+ALTER TABLE `galerija`
   ADD PRIMARY KEY (`id`);
 
 --
@@ -208,9 +282,21 @@ ALTER TABLE `tankai`
 --
 
 --
+-- AUTO_INCREMENT for table `apie_mus`
+--
+ALTER TABLE `apie_mus`
+  MODIFY `id` int(11) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=2;
+
+--
 -- AUTO_INCREMENT for table `footer`
 --
 ALTER TABLE `footer`
+  MODIFY `id` int(11) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=2;
+
+--
+-- AUTO_INCREMENT for table `galerija`
+--
+ALTER TABLE `galerija`
   MODIFY `id` int(11) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=2;
 
 --

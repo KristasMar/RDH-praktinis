@@ -38,7 +38,7 @@ if (!$resultHeader) {
 
 $header = $resultHeader->fetch_assoc();
 
-// PAGRINDINIS
+// LEOPARD 2A6 duomenys
 $sqlPagrindinis = "SELECT * FROM leopard_2a6";
 $resultPagrindinis = $conn->query($sqlPagrindinis);
 
@@ -61,6 +61,21 @@ $footer = $resultFooter->fetch_assoc();
 // Uždaryti prisijungimą prie DB
 $conn->close();
 
+$kaire = [
+    "k1" => "Įgula:",
+    "k2" => "Eksploatuojamas nuo:",
+    "k3" => "Eksploatacija baigta:",
+    "k4" => "Amfibinis:",
+    "k5" => "Kuras:",
+    "k6" => "Galia:",
+    "k7" => "Didž. greitis:",
+    "k8" => "Veikimo nuotolis:",
+    "k9" => "Aukštis:",
+    "k10" => "Ilgis:",
+    "k11" => "Svoris:",
+    "k12" => "Plotis:"
+];
+
 // Nuskaitome HTML šabloną kaip tekstą
 $template = file_get_contents('template.html');
 
@@ -77,6 +92,11 @@ $template = str_replace("{{leopard_2a6_pavadinimas}}", $header['leopard_2a6_pava
 
 
 // LEOPARD 2A6 duomenys
+// Kairės lentelės pusės duomenys iš PHP
+foreach ($kaire as $key => $value) {
+    $template = str_replace("{{" . $key . "}}", $value, $template);
+}
+
 $template = str_replace("{{antraste_tekstas}}", $pagrindinis['antraste_tekstas'], $template);
 $template = str_replace("{{NATO}}", $pagrindinis['NATO'], $template);
 $template = str_replace("{{igula}}", $pagrindinis['igula'], $template);

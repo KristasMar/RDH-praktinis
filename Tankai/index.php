@@ -61,6 +61,7 @@ $footer = $resultFooter->fetch_assoc();
 // Uždaryti prisijungimą prie DB
 $conn->close();
 
+
 // Nuskaitome HTML šabloną kaip tekstą
 $template = file_get_contents('template.html');
 

@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="lt">
+<head>
+	<title>{{title_apie_mus}}</title>
+	<meta charset="utf-8">
+	<meta name="description" content="Recce Defense Hub komanda – karinės technikos entuziastai. Mūsų tikslas: aiškiai pristatyti tankus ir ginkluotę su patikimais šaltiniais.">
+	<meta name="keywords" content="apie mus, Recce Defense Hub, komanda, misija, kontaktai, karinė edukacija, informacinis projektas, patikimi šaltiniai">
+	<meta name="robots" content="noindex, nofollow">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<link rel="stylesheet" type="text/css" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link href="https://fonts.googleapis.com/css2?family=Anton&display=swap" rel="stylesheet">
+	<link rel="icon" type="image/x-icon" href="../favicon.ico">
+
+</head>
+<body>
+<header>
+	<div class="funkciju_langas">
+		<a href="https://www.facebook.com/" target="_blank">
+			<img src="../images/header/FB.png" alt="Facebook ">
+		</a>	
+	</div>
+	
+	<nav>
+		<div class="tankai_header">
+			<a href="../index.php"><img class="logo" src="../images/header/Pgr_logo.png" alt="Recce Defense hub logotipas"></a>
+			<h1 class="pavadinimas">{{apie_mus_pavadinimas}}</h1>
+			<a href="../apie_mus/index.php"><img class="tankai_logo" src="../images/header/About_did.png" alt="Tanko logotipas"></a>
+		</div>		
+		
+	</nav>
+</header>
+
+<main>
+
+	<section class="antraste" >
+
+		<p class="antraste_tekstas">
+			{{t1}}
+		</p>
+
+		<p class="antraste_tekstas">
+			{{t2}}
+		</p>
+
+		<h3 class="antraste_p">{{p1}}</h3>
+		<ul class="antraste_sarasas">
+			<li>{{li1}}</li>
+			<li>{{li2}}</li>
+			<li>{{li3}}</li>
+			<li>{{li4}}</li>
+		</ul>
+
+		<p class="antraste_tekstas">
+			{{t3}}
+		</p>
+
+		<p class="antraste_tekstas">
+			{{t4}}
+		</p>
+
+		<p class="antraste_kontaktai">
+			{{t5}}
+			<a href="mailto:info@RDH.com">{{i1}}</a>
+		</p>
+		<h3 class="antraste_p">{{p2}}</h3>
+		<ol class="antraste_sarasas">
+		<li>{{li5}}</li>
+		<li>{{li6}}</li>
+		<li>{{li7}}</li>
+		<li>{{li8}}</li>
+		<li>{{li9}}</li>
+		<li>{{li10}}</li>
+		</ol>
+	</section>
+		<video class="logo_video"
+			autoplay
+			muted
+			loop
+			preload="auto"
+			aria-label="RDH logo animation">
+			<source src="../images/3D.webm" type="video/webm">
+    	</video>
+		<div class="map">
+			<iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d37736.09460853922!2d24.5036197529503!3d55.81725239349913!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x46e62a92c3c03755%3A0x7566fe18a0349af1!2s%C5%BDalios%20girios%20biosferos%20poligonas!5e0!3m2!1slt!2slt!4v1761164387782!5m2!1slt!2slt" 
+				width="600" 
+				height="450" 
+				style="border:0;" 
+				allowfullscreen="" 
+				loading="lazy" 
+				referrerpolicy="no-referrer-when-downgrade">
+			</iframe>
+		</div>
+		<div class="map_tel">
+			<iframe src="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d71612.19535235419!2d24.614127!3d55.882077!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x46e62a92c3c03755%3A0x7566fe18a0349af1!2s%C5%BDalios%20girios%20biosferos%20poligonas!5e0!3m2!1slt!2slt!4v1761297989592!5m2!1slt!2slt" 
+				allowfullscreen="" 
+				loading="lazy" 
+				referrerpolicy="no-referrer-when-downgrade">
+			</iframe>
+		</div>
+		<div class="map_tel2">
+			<iframe src="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d71612.19535235419!2d24.614127!3d55.882077!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x46e62a92c3c03755%3A0x7566fe18a0349af1!2s%C5%BDalios%20girios%20biosferos%20poligonas!5e0!3m2!1slt!2slt!4v1761297989592!5m2!1slt!2slt" 
+				allowfullscreen="" 
+				loading="lazy" 
+				referrerpolicy="no-referrer-when-downgrade">
+			</iframe>
+		</div>
+	<section class="forma">
+  <h3 class="antraste_p">Palikite atsiliepimą</h3>
+
+  <form class="formos_kelias" action="#" method="post">
+		<!-- 1) Tekstas: Vardas -->
+		<div class="laukas">
+		<label for="vardas">Vardas *</label>
+		<input
+			type="text" id="vardas" name="vardas" required
+			autocomplete="given-name" inputmode="text"
+			pattern="^[A-Za-zĄČĘĖĮŠŲŪŽąčęėįšųūž'\- ]{2,}"
+			title="Leidžiamos tik raidės (mažiausiai 2).">
+		</div>
+
+		<!-- 2) Tekstas: Pavardė -->
+		<div class="laukas">
+		<label for="pavarde">Pavardė *</label>
+		<input
+			type="text" id="pavarde" name="pavarde" required
+			autocomplete="family-name" inputmode="text"
+			pattern="^[A-Za-zĄČĘĖĮŠŲŪŽąčęėįšųūž'\- ]{2,}"
+			title="Leidžiamos tik raidės (mažiausiai 2).">
+		</div>
+
+		<!-- 3) El. paštas -->
+		<div class="laukas">
+		<label for="email">El. paštas *</label>
+		<input
+			type="email" id="email" name="email" required
+			autocomplete="email" inputmode="email"
+			placeholder="vardas@gmail.com">
+		</div>
+
+		<!-- 4) Tel. numeris – neprivalomas -->
+		<div class="laukas">
+		<label for="tel">Tel. nr. (neprivaloma)</label>
+		<input
+			type="tel" id="tel" name="tel" autocomplete="tel" inputmode="tel"
+			pattern="^\+?370\s?\d{2}\s?\d{5}$|^\+?370\d{8}$"
+			title="Pvz.: +370 612 34567">
+		</div>
+
+		<!-- 5) Vertinimo mygtukas -->
+		<fieldset class="laukas set">
+		<legend>Svetainės vertinimas *</legend>
+		<div class="vertinimas">
+			<label><input type="radio" name="vertinimas" value="gerai" required> Gerai</label>
+			<label><input type="radio" name="vertinimas" value="vidutiniskai"> Vidutiniškai</label>
+			<label><input type="radio" name="vertinimas" value="blogai"> Blogai</label>
+		</div>
+		</fieldset>
+
+		<!-- 6) Tekstinė sritis: komentarai -->
+		<div class="laukas set">
+		<label for="komentarai">Komentarai *</label>
+		<textarea id="komentarai" name="komentarai" rows="5" required
+			minlength="10" maxlength="800"
+			placeholder="Ką norėtumėte patobulinti arba kokios technikos trūksta svetainėje?"></textarea>
+		<small class="hint">Min. 10 simbolių • Maks. 800</small>
+		</div>
+
+		<div class="actions set">
+		<button type="submit" class="mygtukas">Siųsti</button>
+		<button type="reset" class="mygtukas isvalyti">Išvalyti</button>
+		</div>
+ 	 </form>
+	</section>
+</main>
+<footer>
+	<div class="footer">
+		<p class="sukis">{{sukis}}</p>
+		<p class="kontaktai">{{kontaktai}}</p>
+		<p class="copy">{{copy}}</p>
+	</div>
+</footer>
+</body>
+</html>
