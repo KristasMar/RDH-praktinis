@@ -17,8 +17,9 @@ if (!isset($_SESSION['admin_id'])) {
     <p>Sveikas, <?php echo htmlspecialchars($_SESSION['admin_vardas']); ?>!</p>
 
     <ul>
-        <li><a href="redaguoti_pagrindini.php">Redaguoti pagrindinį puslapį</a></li>
+        <li><a href="redaguoti_pagrindini.php">Redaguoti pagrindinio puslaio naujienas</a></li>
         <li><a href="redaguoti_info.php">Redaguoti svetainės informaciją</a></li>
+        <li><a href="redaguoti_atsiliepimus.php">Valdyti atsiliepimus</a></li>
         <li><a href="logout.php">Atsijungti</a></li>
     </ul>
 </body>

@@ -3,7 +3,7 @@
 -- https://www.phpmyadmin.net/
 --
 -- Host: localhost
--- Generation Time: Mar 13, 2026 at 09:22 PM
+-- Generation Time: Mar 14, 2026 at 10:51 PM
 -- Server version: 10.4.28-MariaDB
 -- PHP Version: 8.2.4
 
@@ -78,6 +78,29 @@ INSERT INTO `apie_mus` (`id`, `t1`, `t2`, `p1`, `li1`, `li2`, `li3`, `li4`, `t3`
 -- --------------------------------------------------------
 
 --
+-- Table structure for table `atsiliepimai`
+--
+
+CREATE TABLE `atsiliepimai` (
+  `id` int(11) NOT NULL,
+  `vardas` varchar(200) NOT NULL,
+  `pavarde` varchar(200) NOT NULL,
+  `email` varchar(200) NOT NULL,
+  `tel` varchar(100) NOT NULL,
+  `vertinimas` varchar(20) NOT NULL,
+  `komentarai` text NOT NULL
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_general_ci;
+
+--
+-- Dumping data for table `atsiliepimai`
+--
+
+INSERT INTO `atsiliepimai` (`id`, `vardas`, `pavarde`, `email`, `tel`, `vertinimas`, `komentarai`) VALUES
+(2, 'Tomas', 'Tomas', 't@t.com', '+37086662345', 'gerai', 'sdsdsadasd');
+
+-- --------------------------------------------------------
+
+--
 -- Table structure for table `footer`
 --
 
@@ -93,7 +116,7 @@ CREATE TABLE `footer` (
 --
 
 INSERT INTO `footer` (`id`, `sukis`, `kontaktai`, `copy`) VALUES
-(1, 'Recce Defense Hub — pristato šiandieniniuose konfliktuose naudojamą karinę techniką.', 'Kontaktai: info@RDH.com<', '© 2025 Recce Defense Hub');
+(1, 'Recce Defense Hub — pristato šiandieniniuose konfliktuose naudojamą karinę techniką.', 'Kontaktai: info@RDH.com', '© 2026 Recce Defense Hub');
 
 -- --------------------------------------------------------
 
@@ -157,15 +180,16 @@ CREATE TABLE `header` (
   `tankai_pavadinimas` varchar(100) NOT NULL,
   `leopard_2a6_pavadinimas` varchar(100) NOT NULL,
   `galerija_pavadinimas` varchar(100) NOT NULL,
-  `apie_mus_pavadinimas` varchar(100) NOT NULL
+  `apie_mus_pavadinimas` varchar(100) NOT NULL,
+  `logo` varchar(200) NOT NULL
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_general_ci;
 
 --
 -- Dumping data for table `header`
 --
 
-INSERT INTO `header` (`id`, `title`, `RDH1`, `RDH2`, `RDH3`, `tankai_pavadinimas`, `leopard_2a6_pavadinimas`, `galerija_pavadinimas`, `apie_mus_pavadinimas`) VALUES
-(1, 'RECCE DEFENCE HUB', 'RECCE', 'DEFENCE', 'HUB', 'TANKAI', 'LEOPARD 2A6', 'GALERIJA', 'APIE MUS');
+INSERT INTO `header` (`id`, `title`, `RDH1`, `RDH2`, `RDH3`, `tankai_pavadinimas`, `leopard_2a6_pavadinimas`, `galerija_pavadinimas`, `apie_mus_pavadinimas`, `logo`) VALUES
+(1, 'RECCE DEFENCE HUB', 'RECCE', 'DEFENCE', 'HUB', 'TANKAI', 'LEOPARD 2A6', 'GALERIJA', 'APIE MUS', 'Pgr_logo.png');
 
 -- --------------------------------------------------------
 
@@ -263,6 +287,12 @@ ALTER TABLE `apie_mus`
   ADD PRIMARY KEY (`id`);
 
 --
+-- Indexes for table `atsiliepimai`
+--
+ALTER TABLE `atsiliepimai`
+  ADD PRIMARY KEY (`id`);
+
+--
 -- Indexes for table `footer`
 --
 ALTER TABLE `footer`
@@ -319,6 +349,12 @@ ALTER TABLE `admin`
 --
 ALTER TABLE `apie_mus`
   MODIFY `id` int(11) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=2;
+
+--
+-- AUTO_INCREMENT for table `atsiliepimai`
+--
+ALTER TABLE `atsiliepimai`
+  MODIFY `id` int(11) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=4;
 
 --
 -- AUTO_INCREMENT for table `footer`

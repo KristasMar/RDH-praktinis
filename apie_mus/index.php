@@ -74,6 +74,7 @@ $template = str_replace("{{title_apie_mus}}", $head['title_pagrindinis'], $templ
 
 // HEADER duomenys
 $template = str_replace("{{apie_mus_pavadinimas}}", $header['apie_mus_pavadinimas'], $template);
+$template = str_replace("{{logo}}", $header['logo'], $template);
 
 
 // PAGRINDINIS duomenys

@@ -20,11 +20,14 @@
 		<a href="https://www.facebook.com/" target="_blank">
 			<img src="../images/header/FB.png" alt="Facebook ">
 		</a>	
+		<a href="../prisijungti.html">
+    		<img src="../images/header/login.jpg" alt="Prisijungti">
+		</a>	
 	</div>
 	
 	<nav>
 		<div class="tankai_header">
-			<a href="../index.php"><img class="logo" src="../images/header/Pgr_logo.png" alt="Recce Defense hub logotipas"></a>
+			<a href="../index.php"><img class="logo" src="../images/header/{{logo}}" alt="Recce Defense hub logotipas"></a>
 			<h1 class="pavadinimas">{{apie_mus_pavadinimas}}</h1>
 			<a href="../apie_mus/index.php"><img class="tankai_logo" src="../images/header/About_did.png" alt="Tanko logotipas"></a>
 		</div>		
@@ -109,69 +112,65 @@
 	<section class="forma">
   <h3 class="antraste_p">Palikite atsiliepimą</h3>
 
-  <form class="formos_kelias" action="#" method="post">
-		<!-- 1) Tekstas: Vardas -->
+	<form action="siusti_atsiliepima.php" class="formos_kelias" method="post">
+
 		<div class="laukas">
-		<label for="vardas">Vardas *</label>
-		<input
-			type="text" id="vardas" name="vardas" required
-			autocomplete="given-name" inputmode="text"
-			pattern="^[A-Za-zĄČĘĖĮŠŲŪŽąčęėįšųūž'\- ]{2,}"
-			title="Leidžiamos tik raidės (mažiausiai 2).">
+			<label for="vardas">Vardas *</label>
+			<input
+				type="text" id="vardas" name="vardas" required
+				autocomplete="given-name" inputmode="text"
+				pattern="^[A-Za-zĄČĘĖĮŠŲŪŽąčęėįšųūž'\- ]{2,}"
+				title="Leidžiamos tik raidės (mažiausiai 2).">
 		</div>
 
-		<!-- 2) Tekstas: Pavardė -->
 		<div class="laukas">
-		<label for="pavarde">Pavardė *</label>
-		<input
-			type="text" id="pavarde" name="pavarde" required
-			autocomplete="family-name" inputmode="text"
-			pattern="^[A-Za-zĄČĘĖĮŠŲŪŽąčęėįšųūž'\- ]{2,}"
-			title="Leidžiamos tik raidės (mažiausiai 2).">
+			<label for="pavarde">Pavardė *</label>
+			<input
+				type="text" id="pavarde" name="pavarde" required
+				autocomplete="family-name" inputmode="text"
+				pattern="^[A-Za-zĄČĘĖĮŠŲŪŽąčęėįšųūž'\- ]{2,}"
+				title="Leidžiamos tik raidės (mažiausiai 2).">
 		</div>
 
-		<!-- 3) El. paštas -->
 		<div class="laukas">
-		<label for="email">El. paštas *</label>
-		<input
-			type="email" id="email" name="email" required
-			autocomplete="email" inputmode="email"
-			placeholder="vardas@gmail.com">
+			<label for="email">El. paštas *</label>
+			<input
+				type="email" id="email" name="email" required
+				autocomplete="email" inputmode="email"
+				placeholder="vardas@gmail.com">
 		</div>
 
-		<!-- 4) Tel. numeris – neprivalomas -->
 		<div class="laukas">
-		<label for="tel">Tel. nr. (neprivaloma)</label>
-		<input
-			type="tel" id="tel" name="tel" autocomplete="tel" inputmode="tel"
-			pattern="^\+?370\s?\d{2}\s?\d{5}$|^\+?370\d{8}$"
-			title="Pvz.: +370 612 34567">
+			<label for="tel">Tel. nr. (neprivaloma)</label>
+			<input
+				type="tel" id="tel" name="tel" autocomplete="tel" inputmode="tel"
+				pattern="^\+?370\s?\d{2}\s?\d{5}$|^\+?370\d{8}$"
+				title="Pvz.: +370 612 34567">
 		</div>
 
-		<!-- 5) Vertinimo mygtukas -->
 		<fieldset class="laukas set">
-		<legend>Svetainės vertinimas *</legend>
-		<div class="vertinimas">
-			<label><input type="radio" name="vertinimas" value="gerai" required> Gerai</label>
-			<label><input type="radio" name="vertinimas" value="vidutiniskai"> Vidutiniškai</label>
-			<label><input type="radio" name="vertinimas" value="blogai"> Blogai</label>
-		</div>
+			<legend>Svetainės vertinimas *</legend>
+			<div class="vertinimas">
+				<label><input type="radio" name="vertinimas" value="gerai" required> Gerai</label>
+				<label><input type="radio" name="vertinimas" value="vidutiniskai"> Vidutiniškai</label>
+				<label><input type="radio" name="vertinimas" value="blogai"> Blogai</label>
+			</div>
 		</fieldset>
 
-		<!-- 6) Tekstinė sritis: komentarai -->
 		<div class="laukas set">
-		<label for="komentarai">Komentarai *</label>
-		<textarea id="komentarai" name="komentarai" rows="5" required
-			minlength="10" maxlength="800"
-			placeholder="Ką norėtumėte patobulinti arba kokios technikos trūksta svetainėje?"></textarea>
-		<small class="hint">Min. 10 simbolių • Maks. 800</small>
+			<label for="komentarai">Komentarai *</label>
+			<textarea id="komentarai" name="komentarai" rows="5" required
+				minlength="10" maxlength="800"
+				placeholder="Ką norėtumėte patobulinti arba kokios technikos trūksta svetainėje?"></textarea>
+			<small class="hint">Min. 10 simbolių • Maks. 800</small>
 		</div>
 
 		<div class="actions set">
-		<button type="submit" class="mygtukas">Siųsti</button>
-		<button type="reset" class="mygtukas isvalyti">Išvalyti</button>
+			<button type="submit" class="mygtukas">Siųsti</button>
+			<button type="reset" class="mygtukas isvalyti">Išvalyti</button>
 		</div>
- 	 </form>
+
+	</form>
 	</section>
 </main>
 <footer>
