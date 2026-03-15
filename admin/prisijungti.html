@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="lt">
+<head>
+    <meta charset="UTF-8">
+    <title>Administratoriaus prisijungimas</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="login-body">
+    
+    <div class="login-kortele">
+        <h1 class="antraste">Administratoriaus prisijungimas</h1>
+    
+
+        <form action="login.php" method="post">
+            <label>Vartotojo vardas:</label><br>
+            <input type="text" name="vartotojo_vardas" required><br><br>
+
+            <label>Slaptažodis:</label><br>
+            <input type="password" name="slaptazodis" required><br><br>
+
+            <button type="submit" class="trinti-btn-green">Prisijungti</button>
+            <button type="button" class="trinti-btn-red" onclick="window.location.href='../index.php'">Pagrindinis</button>
+        </form>
+    </div>
+</body>
+</html>

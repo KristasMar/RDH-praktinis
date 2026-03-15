@@ -26,12 +26,35 @@ VALUES
 ('$vardas', '$pavarde', '$email', '$tel', '$vertinimas', '$komentarai')";
 
 // Vykdome užklausą
-if ($conn->query($sql)) {
-    echo "Atsiliepimas sėkmingai išsiųstas.<br>";
-    echo "<a href='index.php'>Grįžti atgal</a>";
-} else {
-    echo "Klaida įrašant duomenis";
-}
+$result = $conn->query($sql);
 
 $conn->close();
 ?>
+
+<!DOCTYPE html>
+<html lang="lt">
+<head>
+<meta charset="UTF-8">
+<title>Atsiliepimas</title>
+
+<!-- ČIA įdedamas CSS -->
+<link rel="stylesheet" href="../admin/style.css">
+
+</head>
+<body>
+
+<div class="admin-kortele-siusti">
+
+<?php
+if ($result) {
+    echo "<h2>Atsiliepimas sėkmingai išsiųstas</h2>";
+    echo "<a class='trinti-btn-green' href='index.php'>Grįžti į puslapį</a>";
+} else {
+    echo "<h2>Klaida įrašant duomenis</h2>";
+}
+?>
+
+</div>
+
+</body>
+</html>

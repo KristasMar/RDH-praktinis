@@ -3,7 +3,7 @@
 -- https://www.phpmyadmin.net/
 --
 -- Host: localhost
--- Generation Time: Mar 14, 2026 at 10:51 PM
+-- Generation Time: Mar 15, 2026 at 10:43 AM
 -- Server version: 10.4.28-MariaDB
 -- PHP Version: 8.2.4
 
@@ -96,7 +96,8 @@ CREATE TABLE `atsiliepimai` (
 --
 
 INSERT INTO `atsiliepimai` (`id`, `vardas`, `pavarde`, `email`, `tel`, `vertinimas`, `komentarai`) VALUES
-(2, 'Tomas', 'Tomas', 't@t.com', '+37086662345', 'gerai', 'sdsdsadasd');
+(2, 'Tomas', 'Tomas', 't@t.com', '+37086662345', 'gerai', 'sdsdsadasd'),
+(10, 'Tomas', 'Tomas', 't@t.com', '+37086662345', 'gerai', 'SDSDSADASD');
 
 -- --------------------------------------------------------
 
@@ -246,7 +247,7 @@ CREATE TABLE `pagrindinis` (
 --
 
 INSERT INTO `pagrindinis` (`id`, `tech_pavadinimas1`, `aprasymas1`, `tech_pavadinimas2`, `aprasymas2`, `daugiau`, `RDH_aprasymas`, `antraste_tekstas`, `foto1`, `foto2`) VALUES
-(1, 'LEOPARD 2A6', '„Leopard 2A6“ buvo vienas didžiausių „Leopard 2“ serijos modernizavimo šuolių – jis turi naujus kompozicinius šarvus aplink bokštelį, įskaitant galimybę pridėti ERA....', 'BTR - 80A', 'BTR-80A — tai patobulintas BTR-80, aprūpintas BPPU bokštu ir sustiprintas 30 mm patranka; tai padidina įprasto BTR-80 kovinį pajėgumą.', 'Sužinoti daugiau', 'Recce Defense Hub - tai edukacinė ir duomenimis paremta platforma, skirta padėti kariams ir gynybos specialistams susipažinti su šiuolaikine karine technika bei jos panaudojimu įvairiomis kovos sąlygomis.', 'Tyrinėkite karinių technologijų pasaulį', 'Leopard2A6.png', 'BTR-80A.png');
+(1, 'LEOPARD 2A6', '„Leopard 2A6“ buvo vienas didžiausių „Leopard 2“ serijos modernizavimo šuolių – jis turi naujus kompozicinius šarvus aplink bokštelį, įskaitant galimybę pridėti ERA....', 'BTR - 80A', 'BTR-80A — tai patobulintas BTR-80, aprūpintas BPPU bokštu ir sustiprintas 30 mm patranka; tai padidina įprasto BTR-80 kovinį pajėgumą.', 'Sužinoti daugiau', 'Recce Defense Hub - tai edukacinė ir duomenimis paremta platforma, skirta padėti kariams ir gynybos specialistams susipažinti su šiuolaikine karine technika bei jos panaudojimu įvairiomis kovos sąlygomis.', 'Tyrinėkite karinių technologijų pasaulį', '', 'BTR-80A.png');
 
 -- --------------------------------------------------------
 
@@ -354,7 +355,7 @@ ALTER TABLE `apie_mus`
 -- AUTO_INCREMENT for table `atsiliepimai`
 --
 ALTER TABLE `atsiliepimai`
-  MODIFY `id` int(11) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=4;
+  MODIFY `id` int(11) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=11;
 
 --
 -- AUTO_INCREMENT for table `footer`
